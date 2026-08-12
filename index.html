@@ -3,14 +3,40 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width", initial-scale="1.0">
-    <title> Fresh Fruits by Foodly Invercargill</title>
-    <!-- Add this in your <head>, before your CSS file link -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fresh Fruits From Invercargill | Foodly NZ</title>
+    <meta name="description" content="Fresh, locally grown fruit straight from our roadside stand in Invercargill. Seasonal cherries, apricots, and more — picked fresh, sold fast.">
+
+    <!-- Open Graph / social sharing -->
+    <meta property="og:title" content="Fresh Fruits From Invercargill">
+    <meta property="og:description" content="Locally grown, seasonal fruit — straight from our roadside stand in Invercargill.">
+    <meta property="og:image" content="https://jjm148.github.io/fruit-stand/images/fruit1.jpg">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_NZ">
+
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
+
+    <!-- Local business structured data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Foodly Fruit Stand",
+      "image": "https://jjm148.github.io/fruit-stand/images/fruit1.jpg",
+      "description": "Roadside fruit stand in Invercargill selling fresh, locally grown seasonal fruit.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Invercargill",
+        "addressCountry": "NZ"
+      }
+    }
+    </script>
 </head>
 
 <body>
